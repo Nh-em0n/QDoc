@@ -7,6 +7,32 @@ This manual covers AppMan from the beginning: what it is, how it works, how to i
 
 The commands are written primarily for Ubuntu, but most of the instructions also apply to other Debian-based Linux distributions.
 
+## Table of Contents
+
+1. [What is AppMan?](#1-what-is-appman)
+2. [AppMan vs AM: What is the difference?](#2-appman-vs-am-what-is-the-difference)
+3. [Understanding AppImage before using AppMan](#3-understanding-appimage-before-using-appman)
+4. [Installing AppMan on Ubuntu](#4-installing-appman-on-ubuntu)
+5. [First-time AppMan configuration](#5-first-time-appman-configuration)
+6. [Finding applications available in AppMan](#6-finding-applications-available-in-appman)
+7. [Installing Linux applications with AppMan](#7-installing-linux-applications-with-appman)
+8. [Where are installed applications stored?](#8-where-are-installed-applications-stored)
+9. [Listing installed applications](#9-listing-installed-applications)
+10. [Updating installed applications](#10-updating-installed-applications)
+11. [Uninstalling applications with AppMan](#11-uninstalling-applications-with-appman)
+12. [Changing the installation directory](#12-changing-the-installation-directory)
+13. [Installing AppMan applications on another drive](#13-installing-appman-applications-on-another-drive)
+14. [Manually moving an existing installation](#14-manually-moving-an-existing-installation)
+15. [Removing AppMan itself](#15-removing-appman-itself)
+16. [Making AppMan applications visible in Ulauncher](#16-making-appman-applications-visible-in-ulauncher)
+17. [AppMan command reference](#17-appman-command-reference)
+18. [Troubleshooting common problems](#18-troubleshooting-common-problems)
+19. [Recommended application-management workflow](#19-recommended-application-management-workflow)
+20. [Official documentation and useful resources](#20-official-documentation-and-useful-resources)
+21. [My recommendations for your Ubuntu setup](#21-my-recommendations-for-your-ubuntu-setup)
+
+---
+
 ## 1. What is AppMan?
 
 [GitHub - ivan-hc/AppMan: AppImage Package Manager. "AppMan" is a redistribution of "AM" Application Manager, that does not require root privileges to install and manage apps: same code, same apps... two different behavior.](https://images.openai.com/static-rsc-4/b222w1pLwDyZypWQ-ZnzQuEkAgY1sbC7sKphI8kYEiXq-nC9C-TESaV64mSdbtr97dgfAztVAxMg0LQtuH4xdIvGMSDbpRJLfUb0rz3HB1wXNqjhxqZc2E0aeCzur9tC-l-EMVYqrhD9H6-cEyfsvuW-dsTinqx9apsUj2aGvPY?purpose=inline)
@@ -57,13 +83,13 @@ Its main features include:
 - Supporting external AppImage sources.
 - Optional application sandboxing.
 
-An important distinction: AppMan does not turn every application into an AppImage. It can also manage certain portable applications distributed as archives or other supported formats. 
+An important distinction: AppMan does not turn every application into an AppImage. It can also manage certain portable applications distributed as archives or other supported formats.
 
 [image](https://www.google.com/s2/favicons?domain=https://github.com\&amp;sz=32)
 
 GitHub+1
 
-
+---
 
 ## 2. AppMan vs AM: What is the difference?
 
@@ -97,6 +123,8 @@ sudo appman -ia google-chrome
 ```
 
 In fact, avoid running AppMan with `sudo`. It is designed to manage applications in your user environment.
+
+---
 
 ## 3. Understanding AppImage before using AppMan
 
@@ -166,6 +194,8 @@ sudo apt install libfuse2
 ```
 
 Do not install this package automatically unless it is needed. Some newer Ubuntu releases use a differently named compatibility package.
+
+---
 
 ## 4. Installing AppMan on Ubuntu
 
@@ -304,6 +334,8 @@ appman -h
 
 Official installation instructions: [AppMan installation documentation](https://github.com/ivan-hc/AppMan?utm_source=chatgpt.com).
 
+---
+
 ## 5. First-time AppMan configuration
 
 When you run AppMan for the first time, it asks where you want to store your applications.
@@ -378,13 +410,13 @@ You can also inspect the directory:
 ls -lah ~/.config/appman/
 ```
 
-Important: Do not simply edit the configuration file to change the application directory. Changing it changes where AppMan looks for applications; it does not automatically move existing installations. Use the relocation procedure described later. 
+Important: Do not simply edit the configuration file to change the application directory. Changing it changes where AppMan looks for applications; it does not automatically move existing installations. Use the relocation procedure described later.
 
 [image](https://www.google.com/s2/favicons?domain=https://github.com\&amp;sz=32)
 
 GitHub+1
 
-
+---
 
 ## 6. Finding applications available in AppMan
 
@@ -435,6 +467,8 @@ You can browse the online application catalog:
 [Portable Linux Apps – Application Database](https://portable-linux-apps.github.io/apps/?utm_source=chatgpt.com)
 
 This is useful when you do not know the exact application identifier.
+
+---
 
 ## 7. Installing Linux applications with AppMan
 
@@ -542,6 +576,8 @@ You can also use the `-e` option for supported external GitHub projects when you
 
 GitHub+1
 
+---
+
 ## 8. Where are installed applications stored?
 
 When AppMan installs an application, it does not simply put one `.AppImage` file into your Applications directory.
@@ -590,6 +626,8 @@ The exact files depend on the application and its installation script.
 [image](https://www.google.com/s2/favicons?domain=https://github.com\&amp;sz=32)
 
 GitHub+1
+
+---
 
 ## 9. Listing installed applications
 
@@ -651,6 +689,8 @@ find ~/Applications/google-chrome -maxdepth 2 -type f
 
 This helps you understand where AppMan has placed the application's files.
 
+---
+
 ## 10. Updating installed applications
 
 One of the biggest advantages of AppMan is application update management.
@@ -691,13 +731,13 @@ This synchronizes AppMan with its latest script version.
 appman -v
 ```
 
-Note: AppMan's updater depends on the application-specific installation script. Not every upstream application necessarily provides the same update mechanism. 
+Note: AppMan's updater depends on the application-specific installation script. Not every upstream application necessarily provides the same update mechanism.
 
 [image](https://www.google.com/s2/favicons?domain=https://github.com\&amp;sz=32)
 
 GitHub+1
 
-
+---
 
 ## 11. Uninstalling applications with AppMan
 
@@ -767,6 +807,8 @@ For example:
 These directories may contain browser profiles, cache, extensions, and user settings.
 
 Important: If you want to preserve your browser profile, back it up before uninstalling. Do not blindly delete the entire `.config` or `.local/share` directories.
+
+---
 
 ## 12. Changing the installation directory
 
@@ -849,13 +891,13 @@ Recommended relocation method
 
 This is safer than manually moving directories because AppMan needs to maintain its application-management structure and integrations.
 
-Official documentation: [Changing the destination path](https://github.com/ivan-hc/AM?utm_source=chatgpt.com#how-to-set-the-path-to-local-apps). 
+Official documentation: [Changing the destination path](https://github.com/ivan-hc/AM?utm_source=chatgpt.com#how-to-set-the-path-to-local-apps).
 
 [image](https://www.google.com/s2/favicons?domain=https://github.com\&amp;sz=32)
 
 GitHub+1
 
-
+---
 
 ## 13. Installing AppMan applications on another drive
 
@@ -988,6 +1030,8 @@ Prefer a stable UUID-based mount point such as:
 
 Do not configure AppMan to use a removable drive that may frequently be disconnected.
 
+---
+
 ## 14. Manually moving an existing installation
 
 Sometimes you may want to move application files yourself rather than using AppMan's relocation procedure.
@@ -1020,6 +1064,8 @@ However, this is only a file copy, not a completed AppMan relocation.
 Do not delete the old directory or change the configuration until you have verified the new installation and its launchers.
 
 For normal users, use the official relocation command instead.
+
+---
 
 ## 15. Removing AppMan itself
 
@@ -1079,6 +1125,8 @@ rm -rf ~/Applications
 ```
 
 If you used another directory, replace that path accordingly.
+
+---
 
 ## 16. Making AppMan applications visible in Ulauncher
 
@@ -1166,6 +1214,8 @@ google-chrome
 
 If this works but Ulauncher does not find it, the issue is likely with application discovery rather than AppMan itself.
 
+---
+
 ## 17. AppMan command reference
 
 Here is a quick reference to the most useful commands.
@@ -1193,13 +1243,13 @@ Here is a quick reference to the most useful commands.
 | `appman --sandbox NAME`         | Run an application in a sandbox            |
 | `appman --disable-sandbox NAME` | Disable its sandbox                        |
 
-These are the principal commands; some options have additional flags and behavior depending on the application and AppMan version. 
+These are the principal commands; some options have additional flags and behavior depending on the application and AppMan version.
 
 [image](https://www.google.com/s2/favicons?domain=https://github.com\&amp;sz=32)
 
 GitHub+2
 
-
+---
 
 ## 18. Troubleshooting common problems
 
@@ -1305,6 +1355,8 @@ appman --launcher ~/Downloads/application.AppImage
 
 For fully managed installation and updating, use a supported AppMan application script or external repository installation.
 
+---
+
 ## 19. Recommended application-management workflow
 
 For a clean Ubuntu installation, I recommend following this workflow:
@@ -1369,6 +1421,8 @@ Update AppMan:
 appman -s
 ```
 
+---
+
 ## 20. Official documentation and useful resources
 
 | Resource                                                                                   | Purpose                                     |
@@ -1378,6 +1432,8 @@ appman -s
 | [Application database](https://portable-linux-apps.github.io/apps/?utm_source=chatgpt.com) | Browse available applications               |
 | [AppImage official website](https://appimage.org/?utm_source=chatgpt.com)                  | Learn about AppImage                        |
 | [Report problems](https://github.com/ivan-hc/AM/issues?utm_source=chatgpt.com)             | Troubleshooting and bug reports             |
+
+---
 
 ## 21. My recommendations for your Ubuntu setup
 
@@ -1420,12 +1476,14 @@ appman relocate             # Move AppMan applications
 
 You can use `appman -h` whenever you need to inspect the available commands.
 
-Documentation note: AppMan's official documentation is continuously updated. The command reference above is based on its documented interface; check the official repository if a particular option behaves differently in your installed version.</md></sn>
+Documentation note: AppMan's official documentation is continuously updated. The command reference above is based on its documented interface; check the official repository if a particular option behaves differently in your installed version.
+
+---</md></sn>
   <config>
     <tags>#appman</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Nov 01 2026 19:55:13 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 19 2026 09:13:56 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-OMCFH7jIVp</id>
     <duration></duration>
   </config>
