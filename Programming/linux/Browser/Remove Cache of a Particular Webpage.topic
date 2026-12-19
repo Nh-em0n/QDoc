@@ -1,10 +1,32 @@
 
-  <sn></sn>
+  <sn><md>### Remove Cache of Particular Webpage
+
+Browsers cache files per resource (images, scripts, CSS), not per "page," so exact single-page clearing isn't really possible. A hard reload or the Empty Cache and Hard Reload option is the closest to that.
+
+**Method 1: 
+Developer Tools (best for one page, temporary)**
+
+1. Press **F12** (or Ctrl+Shift+I) on the page.
+2. Go to the **Network** tab and tick **Disable cache**. Keep DevTools open.
+3. Reload the page. It will fetch everything fresh, ignoring the cache.
+
+Or, with DevTools open, **right-click the reload button** in the toolbar and choose **Empty Cache and Hard Reload**. This clears the cache for that page's resources and reloads it.
+
+---
+
+**Method 2: 
+Application tab (more control)**
+
+1. Open DevTools (F12) → **Application** tab.
+2. Under **Storage**, click **Clear site data** to wipe cache, storage, and cookies for that site.
+3. Under **Cache → Cache Storage**, you can delete individual cached entries.
+
+</md></sn>
   <config>
     <tags>#remove cache of a particular webpage</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 19 2026 08:47:07 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 19 2026 08:53:30 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-a0D40fSjoB</id>
     <duration></duration>
   </config>
