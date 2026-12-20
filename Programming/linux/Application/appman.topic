@@ -197,7 +197,7 @@ Do not install this package automatically unless it is needed. Some newer Ubuntu
 
 ---
 
-## 4. Installing AppMan on Ubuntu
+## 4. Installing AppMan on Ubuntu{#4-installing-appman-on-ubuntu}
 
 There are two ways to install AppMan.
 
@@ -1483,7 +1483,7 @@ Documentation note: AppMan's official documentation is continuously updated. The
     <tags>#appman</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 19 2026 09:13:56 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 20 2026 19:47:28 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-OMCFH7jIVp</id>
     <duration></duration>
   </config>
