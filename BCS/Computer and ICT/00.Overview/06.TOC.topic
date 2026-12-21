@@ -1,7 +1,12 @@
 
-  <sn><md>## A.Computer {.text-center}
+  <sn><md>### Chapters
 
-+++ ##### 1. Introduction to Computer
+- Computer — 13 chapters
+- Information Technology — 17 chapters
+- Total = 30 chapter
+</md></sn><sn><md>## Computer
+
++++ 1. Introduction to Computer
 
 * Definition of computer
 * Characteristics of computer
@@ -16,7 +21,7 @@
 
 +++
 
-+++ ##### 2. History of Computer
++++ 2. History of Computer
 
 * Abacus
 * Napier's Bones
@@ -39,7 +44,7 @@
 
 +++
 
-+++ ##### 3. Types of Computer
++++ 3. Types of Computer
 
 * Analog computer
 * Digital computer
@@ -59,7 +64,7 @@
 +++
 
 
-+++ ##### 4. Computer Peripherals
++++ 4. Computer Peripherals
 
 * Input devices
 * Keyboard
@@ -90,7 +95,7 @@
 
 
 
-+++ ##### 5. Computer Architecture
++++ 5. Computer Architecture
 
 * CPU
 * ALU
@@ -120,7 +125,7 @@
 
 +++
 
-+++ ##### 6. Memory &amp; Storage
++++ 6. Memory &amp; Storage
 
 * Bit
 * Nibble
@@ -151,7 +156,7 @@
 * Memory card
 +++
 
-+++ ##### 7. Computer Performance
++++ 7. Computer Performance
 
 * CPU performance
 * Clock speed
@@ -170,7 +175,7 @@
 * Factors affecting computer speed
 +++
 
-+++ ##### 8. Number Systems and Logic Gate
++++ 8. Number Systems and Logic Gate
 
 * Number system
 * Base/radix
@@ -201,7 +206,7 @@
 +++
 
 
-+++ ##### 9. Operating Systems
++++ 9. Operating Systems
 
 * Operating system definition
 * Functions of operating system
@@ -231,7 +236,7 @@
 +++
 
 
-+++ ##### 10. Embedded Computer
++++ 10. Embedded Computer
 
 * Embedded system
 * Embedded computer
@@ -252,7 +257,7 @@
 +++
 
 
-+++ ##### 11. Computer Software &amp; Programs
++++ 11. Computer Software &amp; Programs
 
 * Software
 * System software
@@ -279,7 +284,7 @@
 +++ 
 
 
-+++ ##### 12. Computer Virus &amp; Security
++++ 12. Computer Virus &amp; Security
 
 * Computer virus
 * Malware
@@ -302,7 +307,7 @@
 * Network security
 +++
 
-+++ ##### 13. Database System
++++ 13. Database System
 
 * Data
 * Database
@@ -334,13 +339,13 @@
     <tags>#02.final chapters</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 21 2026 20:56:04 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 21 2026 21:56:32 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-3MTmP9aBOa</id>
     <duration></duration>
   </config>
-<sn><md>### **B. Information Technology** {.text-center}
+<sn><md>### Information Technology
 
-+++ #### **14. Information Technology Fundamentals**
++++ 14. Information Technology Fundamentals
 
 * Information Technology (IT)
 * Information and Communication Technology (ICT)
@@ -359,7 +364,7 @@
 
 +++ 
 
-+++ #### **15. E-Commerce**
++++ 15. E-Commerce
 
 * E-commerce
 * E-business
@@ -380,7 +385,7 @@
 +++
 
 
-+++ #### **16. Cellular Data Networks**
++++ 16. Cellular Data Networks
 
 * Cellular network
 * Mobile communication
@@ -404,7 +409,7 @@
 +++
 
 
-+++ #### **17. Computer Networks**
++++ 17. Computer Networks
 
 * Computer network
 * Network components
@@ -426,7 +431,7 @@
 +++
 
 
-+++ #### **18. Network Topology &amp; Devices**
++++ 18. Network Topology &amp; Devices
 
 * Network topology
 * Bus topology
@@ -447,7 +452,7 @@
 * Wireless router
 +++
 
-+++ #### **19. Smartphone Technology**
++++ 19. Smartphone Technology
 
 * Smartphone
 * Mobile operating systems
@@ -471,7 +476,7 @@
 +++
 
 
-+++ #### **20. World Wide Web**
++++ 20. World Wide Web
 
 * World Wide Web
 * Website
@@ -494,7 +499,7 @@
 +++
 
 
-+++ #### **21. Internet**
++++ 21. Internet
 
 * Internet
 * History of Internet
@@ -523,7 +528,7 @@
 +++
 
 
-+++ #### **22. Daily-Use Computing Technology**
++++ 22. Daily-Use Computing Technology
 
 * Email
 * Online banking
@@ -545,7 +550,7 @@
 +++
 
 
-+++ #### **23. E-mail**
++++ 23. E-mail
 
 * Electronic mail
 * Email address
@@ -567,7 +572,7 @@
 +++
 
 
-+++ #### **24. Client-Server Management**
++++ 24. Client-Server Management
 
 * Client
 * Server
@@ -586,7 +591,7 @@
 +++
 
 
-+++ #### **25. Mobile Technology Features**
++++ 25. Mobile Technology Features
 
 * SMS
 * MMS
@@ -608,7 +613,7 @@
 +++
 
 
-+++ #### **26. Tech Giants &amp; Their Services**
++++ 26. Tech Giants &amp; Their Services
 
 * Google
 * Microsoft
@@ -633,7 +638,7 @@
 +++
 
 
-+++ #### **27. Cloud Computing**
++++ 27. Cloud Computing
 
 * Cloud computing
 * Cloud storage
@@ -657,7 +662,7 @@
 +++
 
 
-+++ #### **28. Social Networking**
++++ 28. Social Networking
 
 * Social media
 * Social networking
@@ -680,7 +685,7 @@
 +++
 
 
-+++ #### **29. Robotics**
++++ 29. Robotics
 
 * Robot
 * Robotics
@@ -703,7 +708,7 @@
 +++
 
 
-+++ #### **30. Cyber Crime &amp; Cyber Security**
++++ Cyber Crime &amp; Cyber Security
 
 * Cybercrime
 * Hacking
@@ -736,11 +741,4 @@
 * Information security
 * Safe Internet practices
 +++
-</md></sn><sn><md>**Complete structure**
-
-**Computer — 13 chapters → 13 × topics**
-
-**Information Technology — 17 chapters → 17 × topics**
-
-**Total — 30 chapters covering the complete BCS Preliminary Computer &amp; Information Technology syllabus.**
 </md></sn>
