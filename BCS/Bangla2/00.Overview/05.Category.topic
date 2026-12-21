@@ -1,10 +1,43 @@
 
-  <sn></sn>
+  <sn><md>### Category
+
+* প্রয়োগ-অপপ্রয়োগ (Usage and Misusage)
+* বানান ও বাক্য শুদ্ধি (Spelling and Sentence Correction)
+* পরিভাষা (Terminology)
+* সমার্থক ও বিপরীতার্থক শব্দ (Synonyms and Antonyms)
+* 
+* ধ্বনি (Sound)
+* বর্ণ (Letter)
+* শব্দ (Word)
+* পদ (Parts of Speech)
+* বাক্য (Sentence)
+* প্রত্যয় (Prefix/Suffix)
+* সন্ধি (Juncture/Elision)
+* সমাস (Compound Words)
+</md></sn>
   <config>
     <tags>#05.category</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 21 2026 16:59:05 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 21 2026 17:00:02 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-NwDHWgFOkL</id>
     <duration></duration>
   </config>
+<sn><md>### Analysis
+
+| শ্রেণি | প্রশ্ন সংখ্যা | শতকরা হার |
+| :--- | :--- | :--- |
+| বানান ও বাক্য শুদ্ধি | ৬০ | ১৭.০% |
+| বাক্য | ৪৮ | ১৩.৬% |
+| প্রয়োগ-অপপ্রয়োগ | ৩৮ | ১০.৮% |
+| শব্দ | ৩৮ | ১০.৮% |
+| সমাস | ৩২ | ৯.১% |
+| সমার্থক ও বিপরীতার্থক শব্দ | ২৭ | ৭.৭% |
+| ধ্বনি | ২৫ | ৭.১% |
+| প্রত্যয় | ২৪ | ৬.৮% |
+| সন্ধি | ২২ | ৬.৩% |
+| পদ | ১৮ | ৫.১% |
+| পরিভাষা | ১২ | ৩.৪% |
+| বর্ণ | ৮ | ২.৩% |
+| **মোট** | **৩৫২** | **১০০%** |
+</md></sn>
