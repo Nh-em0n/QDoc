@@ -5,7 +5,7 @@ We have total 12 chapters for preli: Bangla1 , Bangla2 , Eng1 , Eng2 , BA , IA ,
 
 ##### Component of Subject:
 
-- **Properties :** Such as group,marks,frequency,updates.
+- **Properties :** Such as group,marks,marks percentage,frequency,updates.
 - **Syllabus :** Subject syllabus provided from official and extended part.
 - **QNA :** All previous year question bank.It provides the question level.
 - **Resources :** Source( book,pdf,article,lecture ) from which we preapre content.
@@ -17,7 +17,7 @@ We have total 12 chapters for preli: Bangla1 , Bangla2 , Eng1 , Eng2 , BA , IA ,
     <tags>#subject</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 21 2026 10:00:25 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 21 2026 10:09:45 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-Cs0CCF8r81</id>
     <duration></duration>
   </config>
