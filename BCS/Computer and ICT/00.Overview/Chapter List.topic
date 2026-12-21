@@ -170,7 +170,7 @@
 * Factors affecting computer speed
 +++
 
-+++ ##### 8. Number Systems
++++ ##### 8. Number Systems and Logic Gate
 
 * Number system
 * Base/radix
@@ -197,6 +197,7 @@
 * Signed numbers
 * Unsigned numbers
 * Binary representation of characters
+* Logic Gates
 +++
 
 
@@ -333,7 +334,7 @@
     <tags>#02.final chapters</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 21 2026 20:53:34 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 21 2026 20:56:04 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-3MTmP9aBOa</id>
     <duration></duration>
   </config>
