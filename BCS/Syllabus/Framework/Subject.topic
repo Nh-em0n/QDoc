@@ -10,14 +10,14 @@ We have total 12 chapters for preli: Bangla1 , Bangla2 , Eng1 , Eng2 , BA , IA ,
 - **QNA :** All previous year question bank.It provides the level,frequency of questions.It is a chapter `00.QNA Preli` and `00.QNA Written` that contains all past year questions as a topic.
 - **Resources :** Source( book,pdf,article,lecture ) from which we preapre content.
 - **Category :** Major type of question appeared in the exams.
-- **Content :** List of chapter and corresponding topics in the chapter based on syllabus.
+- **Table of Content :** List of chapter and corresponding topics in the chapter based on syllabus.
 - **Tasklist :** Setting up what read earlier save time when picking up what to read now.It store all the tasklist,what we read,what reamins and what should revise.I will set it as a chapter `00.Tasklist` thus it will appear at the top.
 </md></sn>
   <config>
     <tags>#subject</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 21 2026 10:17:22 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 21 2026 13:16:54 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-Cs0CCF8r81</id>
     <duration></duration>
   </config>
