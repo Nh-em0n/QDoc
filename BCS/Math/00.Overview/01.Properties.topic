@@ -1,10 +1,20 @@
 
-  <sn></sn>
+  <sn><md>### Properties
+
+| Key | Value |
+|:---------|:--------:|
+| Name   |  Mathematical Reasoning  |
+| Alias   |  Math  |
+| Group   | Science   |
+| Marks   |  20:50 |
+| M%   |  10:5.9 % |
+| Updates  |  Constant  |
+| Method   | Analysis  |</md></sn>
   <config>
     <tags>#01.properties</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 21 2026 23:19:59 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 21 2026 23:25:14 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-bH7ElhjrtN</id>
     <duration></duration>
   </config>
