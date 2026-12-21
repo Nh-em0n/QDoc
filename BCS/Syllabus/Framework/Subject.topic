@@ -8,6 +8,7 @@ We have total 12 chapters for preli: Bangla1 , Bangla2 , Eng1 , Eng2 , BA , IA ,
 - **Properties :** Such as group,marks,dynamicity,memorization.
 - **Syllabus :** Subject syllabus provided from official and extended part.
 - **QNA :** All previous year question bank.It provides the question level.
+- **Resources :** Source( book,pdf,article,lecture ) from which we preapre content.
 - **Category :** Major type of question appeared in the exams.
 - **Content :** List of chapter and corresponding topics in the chapter based on syllabus.
 - **Tasklist :** Setting up what read earlier save time when picking up what to read now.It store all the tasklist,what we read,what reamins and what should revise.I will set it as a chapter `00.Tasklist` thus it will appear at the top.
@@ -16,7 +17,7 @@ We have total 12 chapters for preli: Bangla1 , Bangla2 , Eng1 , Eng2 , BA , IA ,
     <tags>#subject</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 21 2026 09:33:25 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 21 2026 09:43:07 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-Cs0CCF8r81</id>
     <duration></duration>
   </config>
