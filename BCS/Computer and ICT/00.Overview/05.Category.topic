@@ -1,37 +1,361 @@
 
-  <sn><md>### Category
+  <sn><md>### Categories
 
-1. Computer Network
-2. Computer Architecture
-3. Computer Peripherals
-4. Number Systems of Computer
-5. Cyber Crime
-6. Operating Systems
-7. Computer Program
-8. Information Technologies in Practical Fields
-9. Database System
-10. World Wide Web (WWW)
-11. Cloud Computing
-12. Internet
-13. E-Commerce
-14. Cellular Data Network
-15. Smartphone
-16. Daily-Use Computing Technology
-17. Computer in Practical Fields
-18. History of Computer
-19. Tech-Giants Services &amp; Information
-20. Social Networking
-21. Computer Performance
-22. Types of Computers
-23. Embedded Computer
+1. Introduction to Computer
+2. History of Computer
+3. Types of Computer
+4. Computer Peripherals
+5. Computer Architecture
+6. Memory &amp; Storage
+7. Computer Performance
+8. Number Systems and Logic Gate
+9. Operating Systems
+10. Embedded Computer
+11. Computer Software &amp; Programs
+12. Computer Virus &amp; Security
+13. Database System
+14. Information Technology Fundamentals
+15. E-Commerce
+16. Cellular Data Networks
+17. Computer Networks
+18. Network Topology &amp; Devices
+19. Smartphone Technology
+20. World Wide Web
+21. Internet
+22. Daily-Use Computing Technology
+23. E-mail
 24. Client-Server Management
-25. Mobile Features
-26. Robotics</md></sn>
+25. Mobile Technology Features
+26. Tech Giants &amp; Their Services
+27. Cloud Computing
+28. Social Networking
+29. Robotics
+30.Cyber Crime &amp; Cyber Security </md></sn>
   <config>
     <tags>#00.category</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue May 05 2026 12:22:49 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 21 2026 22:21:23 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-28HW1FBDGC</id>
     <duration></duration>
   </config>
+<sn><md>### Analysis
+
+Total: 187 questions
+
+| Category | Questions | % |
+|---|---|---|
+| Number Systems and Logic Gate | 20 | 10.7 |
+| Computer Networks | 17 | 9.1 |
+| Computer Peripherals | 11 | 5.9 |
+| Memory &amp; Storage | 11 | 5.9 |
+| Internet | 11 | 5.9 |
+| Computer Software &amp; Programs | 10 | 5.3 |
+| Computer Virus &amp; Security | 10 | 5.3 |
+| Computer Architecture | 8 | 4.3 |
+| Daily-Use Computing Technology | 8 | 4.3 |
+| Operating Systems | 7 | 3.7 |
+| Database System | 7 | 3.7 |
+| Cloud Computing | 7 | 3.7 |
+| Information Technology Fundamentals | 5 | 2.7 |
+| Network Topology &amp; Devices | 5 | 2.7 |
+| World Wide Web | 5 | 2.7 |
+| E-mail | 5 | 2.7 |
+| Tech Giants &amp; Their Services | 5 | 2.7 |
+| Social Networking | 5 | 2.7 |
+| Cyber Crime &amp; Cyber Security | 5 | 2.7 |
+| E-Commerce | 4 | 2.1 |
+| Cellular Data Networks | 4 | 2.1 |
+| Smartphone Technology | 4 | 2.1 |
+| Computer Performance | 3 | 1.6 |
+| History of Computer | 2 | 1.1 |
+| Types of Computer | 2 | 1.1 |
+| Client-Server Management | 2 | 1.1 |
+| Mobile Technology Features | 2 | 1.1 |
+| Introduction to Computer | 1 | 0.5 |
+| Embedded Computer | 1 | 0.5 |
+| Robotics | 0 | 0.0 |
+</md></sn><sn><md>#### Question Group
+
++++ show
+
+#### 1. Introduction to Computer (1)
+
+1. কম্পিউটারে কোনটি নেই? *(23rd BCS)*
+
+#### 2. History of Computer (2)
+
+1. EDSAC কম্পিউটারে ডেটা সংরক্ষণের জন্য কি ধরনের মেমরি ব্যবহার হতো? *(37th BCS)*
+2. কম্পিউটার কে আবিষ্কার করেন? *(20th BCS)*
+
+#### 3. Types of Computer (2)
+
+1. ল্যাপটপ কি? *(24th BCS)*
+2. Laptop কী? *(17th BCS)*
+
+#### 4. Computer Peripherals (11)
+
+1. SCSI-এর পূর্ণরূপ কী? *(44th BCS)*
+2. নিচের কোন ডিভাইসটি ইনপুট ও আউটপুট ডিভাইস হিসাবে কাজ করে? *(44th BCS)*
+3. Keyboard এবং CPU-এর মধ্যে কোন পদ্ধতিতে data transmission হয়? *(43rd BCS)*
+4. নিচের কোনটি output device নয়? *(43rd BCS)*
+5. মুদ্রিত লেখা সরাসরি ইনপুট নেয়ার জন্য নিচের কোনটি ব্যবহৃত হয়? *(40th BCS)*
+6. নিচের কোনটি একই সাথে ইনপুট ও আউটপুট হিসেবে কাজ করে? *(40th BCS)*
+7. নিচের কোনটি ইনপুট ডিভাইস? *(37th BCS)*
+8. Mobile Phone-এর কোনটি input device নয়? *(36th BCS)*
+9. Plotter কোন ধরনের ডিভাইস? *(36th BCS)*
+10. কম্পিউটার সিস্টেম-এ Scanner একটি কোন ধরনের যন্ত্র? *(35th BCS)*
+11. MICR-এর পূর্ণরূপ কী? *(35th BCS)*
+
+#### 5. Computer Architecture (8)
+
+1. GPU-এর পূর্ণরূপ কী? *(45th BCS)*
+2. নিচের কোনটি ALU-এর আউটপুট রাখার জন্য ব্যবহৃত হয়? *(45th BCS)*
+3. CPU কোন address generate করে? *(40th BCS)*
+4. এক word কত বিট বিশিষ্ট হয়? *(38th BCS)*
+5. কোন ধরনের বাস (bus) ব্যবহৃত হয় না? *(38th BCS)*
+6. কম্পিউটারের সি পি ইউ-এর কোন অংশে গাণিতিক সিদ্ধান্ত গ্রহণের কাজ করে? *(37th BCS)*
+7. Push এবং Pop নিচের কার সাথে সম্পর্কিত? *(37th BCS)*
+8. 8086 কত বিটের মাইক্রো প্রসেসর? *(36th BCS)*
+
+#### 6. Memory &amp; Storage (11)
+
+1. নিচের কোনটি কম্পিউটার মেমোরি হিসেবে দ্রুততম? *(46th BCS)*
+2. 2 কিলোবাইট মেমোরি address করার জন্য কতটি address লাইন দরকার? *(45th BCS)*
+3. নিচের কোন মেমোরিটিতে Access Time সবচেয়ে কম? *(43rd BCS)*
+4. ডিস্ক ডিফ্রাগমেন্টেশন (Disk Defragmentation) ব্যবহৃত হয়— *(38th BCS)*
+5. নিচের কোন মেমোরীটি Non-volatile? *(36th BCS)*
+6. নিচের কোন উক্তিটি সঠিক? (কিলোবাইট) *(36th BCS)*
+7. নিচের কোনটি কম্পিউটারের প্রাইমারি মেমোরি? *(36th BCS)*
+8. কম্পিউটারের মূল মেমোরি তৈরি হয় কী দিয়ে? *(35th BCS)*
+9. কম্পিউটার মেমোরি থেকে সংরক্ষিত ডাটা উত্তোলনের পদ্ধতিকে কী বলে? *(35th BCS)*
+10. প্রোগ্রাম থেকে কপি করা ডাটা কোথায় থাকে? *(35th BCS)*
+11. কম্পিউটারের স্থায়ী স্মৃতিশক্তিকে কি বলে? *(29th BCS)*
+
+#### 7. Computer Performance (3)
+
+1. GHz কিসের একক? *(50th BCS)*
+2. পিসিতে কোন প্রোগ্রামের performance বৃদ্ধির জন্য কোন কাজটি করা সর্বোত্তম? *(50th BCS)*
+3. নিচের কোনটি কম্পিউটার সিস্টেমের কর্মক্ষমতায় কোনো ভূমিকা রাখে না? *(46th BCS)*
+
+#### 8. Number Systems and Logic Gate (20)
+
+1. 0x1234 সংখ্যার বাইনারিরূপ কোনটি? *(50th BCS)*
+2. 4-bit বাইনারি সিস্টেমে শূণ্য এর 2's complement এর ডেসিম্যাল মান কত? *(50th BCS)*
+3. কোনটি কম্বিনেশনাল লজিক সার্কিট নয়? *(50th BCS)*
+4. অক্টাল সংখ্যা (২৪)₈ এর সঠিক বাইনারি রূপ কোনটি? *(46th BCS)*
+5. (2FA)₁₆ সংখ্যাটিকে অক্টালে রূপান্তর করুন। *(45th BCS)*
+6. নিচের কোনটি সার্বজনীন ডিজিটাল লজিক গেইট? *(45th BCS)*
+7. কোন Octal সংখ্যাটি Decimal ৫৫-এর সমতুল্য? *(44th BCS)*
+8. ১০১১১০ বাইনারি নাম্বারের সমতুল্য ডেসিমাল নাম্বার কোনটি? *(43rd BCS)*
+9. যে গেটের আউটপুট ০ শুধুমাত্র যখন সকল ইনপুট ১, তার নাম— *(41st BCS)*
+10. নিচের কোনটি ১০০ এর ২’স কমপ্লিমেন্ট? *(41st BCS)*
+11. নিচের কোনটি সঠিক নয়? (Boolean) *(41st BCS)*
+12. নিচের কোনটি Octal number নয়? *(40th BCS)*
+13. 52₁₆-এর বাইনারী রূপ কোনটি? *(40th BCS)*
+14. ১০১০১১১১ এর ১'স কমপ্লিমেন্ট কোনটি? *(38th BCS)*
+15. কোনটি সঠিক নয়? (Boolean) *(38th BCS)*
+16. যে গেটের সব ইনপুট ০ থাকলে আউটপুট ১ হয়, সেটি— *(38th BCS)*
+17. ২ ইনপুট গেটের ইনপুট সমান হলে আউটপুট ০— কোন গেট? *(37th BCS)*
+18. ইউনিকোডের মাধ্যমে কতগুলো চিহ্নকে নির্দিষ্ট করা যায়? *(37th BCS)*
+19. (1011)₂ + (0101)₂ = ? *(36th BCS)*
+20. Boolean Algebra-এর নিচের কোনটি সঠিক? *(36th BCS)*
+
+#### 9. Operating Systems (7)
+
+1. Windows অপারেটিং সিস্টেম সম্পর্কিত কোন তথ্যটি সঠিক? *(46th BCS)*
+2. symbols, icon-এর মাধ্যমে কম্পিউটারের সাথে সংযোগ— কোনটি নির্দেশ করে? *(46th BCS)*
+3. কোন Job Scheduling Policy Starvation থেকে মুক্ত? *(43rd BCS)*
+4. নিচের কোনটি multi-tasking operating system নয়? *(43rd BCS)*
+5. একটি কম্পিউটার boot করতে পারে না যদি তাতে না থাকে— *(41st BCS)*
+6. Time-shared OS-এর জন্য কোন scheduling policy সবচেয়ে ভাল? *(40th BCS)*
+7. কোনটি অপারেটিং সিস্টেম নয়? *(37th BCS)*
+
+#### 10. Embedded Computer (1)
+
+1. এম্বেডেড সিস্টেমে সাধারণত কোন ধরনের মেমোরি ব্যবহৃত হয়? *(45th BCS)*
+
+#### 11. Computer Software &amp; Programs (10)
+
+1. কোন বিবৃতিটি কম্পাইলার সম্পর্কিত সঠিক? *(46th BCS)*
+2. নিচের কোনটি system software নয়? *(44th BCS)*
+3. নিচের কোনটি Open Source Software? *(44th BCS)*
+4. যে ভাষায় সবকিছু শুধুমাত্র বাইনারি কোডে লেখা হয় তাকে বলে— *(41st BCS)*
+5. API মানে— *(41st BCS)*
+6. কোন প্রোগ্রাম সম্পূর্ণ প্রোগ্রামকে একবারে অনুবাদ ও সম্পাদন করে? *(40th BCS)*
+7. ROM ভিত্তিক প্রোগ্রামগুলোকে কী বলে? *(38th BCS)*
+8. নিচের কোনটি 3G Language নয়? *(36th BCS)*
+9. Back up প্রোগ্রাম বলতে কী বোঝানো হয়? *(35th BCS)*
+10. কম্পিউটারের সফটওয়্যার বলতে কী বুঝানো হয়? *(11th BCS)*
+
+#### 12. Computer Virus &amp; Security (10)
+
+1. কম্পিউটার সায়েন্সে Trojan Horse একটি— *(50th BCS)*
+2. বাহিরের আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষার্থে কোনটি ব্যবহৃত হয়? *(46th BCS)*
+3. নিচের কোনটি Spyware এর উদাহরণ? *(45th BCS)*
+4. ফায়ারওয়ালের প্রাথমিক কাজ কী? *(45th BCS)*
+5. যে প্রোগ্রাম নিজে নিজেই অন্য কম্পিউটারে কপি হয় তাকে কী বলে? *(44th BCS)*
+6. নিচের কোনটি anti-virus সফটওয়্যার নয়? *(43rd BCS)*
+7. নিচের কোনটি anti-virus সফটওয়্যার নয়? *(41st BCS)*
+8. Firewall কি protection দেওয়ার জন্য ব্যবহৃত হয়? *(40th BCS)*
+9. কম্পিউটার ভাইরাস কি? *(32nd BCS)*
+10. কম্পিউটার ভাইরাস হলো— *(21st BCS)*
+
+#### 13. Database System (7)
+
+1. ডেটাবেস হল— *(50th BCS)*
+2. DBMS-এর পূর্ণরূপ কী? *(45th BCS)*
+3. নিচের কোনটি Structured Query Language নয়? *(44th BCS)*
+4. নিচের কোনটি Open Source DBMS? *(43rd BCS)*
+5. রিলেশনাল ডাটাবেস মডেলে কোনটি দ্বারা Relation প্রকাশ করা হয়? *(40th BCS)*
+6. নিচের কোনটি ডেটাবেজ language? *(36th BCS)*
+7. নিচের কোনটি ডাটাবেজ ল্যাঙ্গুয়েজ? *(35th BCS)*
+
+#### 14. Information Technology Fundamentals (5)
+
+1. 'Pixel' দ্বারা কী বুঝায়? *(50th BCS)*
+2. জীববিজ্ঞানে কী ধরনের তথ্য প্রযুক্তি ব্যবহার করা হয়? *(46th BCS)*
+3. কোন প্রযুক্তি Face Recognition সিস্টেমে ব্যবহার করা হয়? *(46th BCS)*
+4. Blockchain-এর প্রতিটি block কী তথ্য বহন করে? *(43rd BCS)*
+5. কোন প্রযুক্তি Face Recognition System-এ সহায়ক? *(43rd BCS)*
+
+#### 15. E-Commerce (4)
+
+1. কোনটি ই-কমার্সের প্লাটফর্ম হিসাবে কাজ করতে পারে? *(50th BCS)*
+2. কোন সাইটটি কেনা-বেচার জন্য নয়? *(38th BCS)*
+3. amazon.com কত সালে প্রতিষ্ঠিত হয়? *(37th BCS)*
+4. কোন সাইটটি কেনা-বেচার জন্য নয়? *(35th BCS)*
+
+#### 16. Cellular Data Networks (4)
+
+1. GPRS বলতে কী বুঝায়? *(46th BCS)*
+2. কোন প্রতিষ্ঠান 4G Standard প্রস্তুতকরণে সম্পৃক্ত? *(44th BCS)*
+3. WiMAX-এর পূর্ণরূপ কি? *(36th BCS)*
+4. তারবিহীন দ্রুতগতির ইন্টারনেট সংযোগের জন্য কোনটি উপযোগী? *(32nd BCS)*
+
+#### 17. Computer Networks (17)
+
+1. TCP OSI মডেলের কোন লেয়ারের প্রোটোকল? *(50th BCS)*
+2. কোন নেটওয়ার্ক সবচেয়ে বেশি জায়গা ব্যাপ্তি হয়? *(46th BCS)*
+3. 'Mbps' এর পূর্ণরূপ কী? *(46th BCS)*
+4. Piconet কী? *(44th BCS)*
+5. কোন মাধ্যমে আলোর পালস্ ব্যবহৃত হয়? *(43rd BCS)*
+6. নিচের কোনটি Bluetooth-এর IEEE standard? *(43rd BCS)*
+7. নিচের কোনটির যোগাযোগের দূরত্ব সবচেয়ে কম? *(41st BCS)*
+8. ব্লুটুথ কত দূরত্ব পর্যন্ত কাজ করে? *(41st BCS)*
+9. Bluetooth কিসের উদাহরণ? *(40th BCS)*
+10. H.323 Protocol সাধারণত কি কাজে ব্যবহৃত হয়? *(40th BCS)*
+11. কোন মাধ্যমে আলোর পালস ব্যবহৃত হয়? *(38th BCS)*
+12. OSI মডেলের স্তর কয়টি? *(38th BCS)*
+13. IPv6 অ্যাড্রেস কত বিটের? *(37th BCS)*
+14. ওয়াই-ফাই নেটওয়ার্কে সংযোগ মাধ্যম কোনটি? *(37th BCS)*
+15. Wi-fi কোন স্ট্যান্ডার্ড-এর উপর ভিত্তি করে কাজ করে? *(36th BCS)*
+16. প্রতিষ্ঠানে ডিভাইস ভাগাভাগি করে নেওয়ার সুবিধা হলো— *(35th BCS)*
+17. পারসোনাল কম্পিউটার যুক্ত করে কী তৈরি করা যায়? *(35th BCS)*
+
+#### 18. Network Topology &amp; Devices (5)
+
+1. LAN-এর একাধিক ডিভাইসকে WAN-এর সাথে সংযুক্ত করে কোন ডিভাইস? *(45th BCS)*
+2. ডিজিটাল সিগন্যালকে অ্যানালগে পরিবর্তনে কোন ডিভাইস ব্যবহৃত হয়? *(43rd BCS)*
+3. কোন নেটওয়ার্ক টপোলজিতে হাব ব্যবহার করা হয়? *(41st BCS)*
+4. কমিউনিকেশন সিস্টেমে গেটওয়ে কি কাজে ব্যবহার হয়? *(36th BCS)*
+5. মডেম-এর মধ্যে কী থাকে? *(32nd BCS)*
+
+#### 19. Smartphone Technology (4)
+
+1. মোবাইল অপারেটররা কোন অ্যালগরিদমে লোকেশন ট্র্যাক করে? *(50th BCS)*
+2. স্মার্টফোনে GPS ব্যবহারের জন্য কোনটি প্রয়োজন? *(50th BCS)*
+3. অ্যান্ড্রয়েড অপারেটিং সিস্টেমের ক্ষেত্রে কোনটি সঠিক? *(37th BCS)*
+4. কোন স্মার্টফোন অপারেটিং সিস্টেমটি ওপেন সোর্স? *(35th BCS)*
+
+#### 20. World Wide Web (5)
+
+1. নিচের কোনটি সার্চ ইঞ্জিন নয়? *(46th BCS)*
+2. hyper-linked document গুলোর কালেকশানকে কী বলে? *(46th BCS)*
+3. কোনটি প্রতিষ্ঠানের ওয়েব ঠিকানাকে নির্দেশ করে? *(43rd BCS)*
+4. প্রথম Web browser কোনটি? *(40th BCS)*
+5. কোনটি ছাড়া Internet-এ প্রবেশ করা সহজ নয়? *(35th BCS)*
+
+#### 21. Internet (11)
+
+1. HTTPS কোন বৈশিষ্ট্য HTTP-এর সাথে যোগ করে? *(50th BCS)*
+2. নিচের কোনটি Google DNS Server এর IP Address? *(45th BCS)*
+3. ইন্টারনেটে তথ্য আদান-প্রদানে সর্বাধিক ব্যবহৃত প্রোটোকল কী? *(45th BCS)*
+4. Hostname-কে IP Address-এ অনুবাদ করে— *(44th BCS)*
+5. কোন Protocol ইন্টারনেটে তথ্য আদান-প্রদানের নিরাপত্তা নিশ্চিত করে? *(44th BCS)*
+6. DNS সার্ভারের কাজ কী? *(43rd BCS)*
+7. ইন্টারনেট সংযোগে কোন প্রোটোকল সর্বাধিক ব্যবহৃত হয়? *(38th BCS)*
+8. TCP দিয়ে কোনটি বোঝানো হয়? *(37th BCS)*
+9. ইন্টারনেট চালুর বছর— *(33rd BCS)*
+10. কম্পিউটার-টু-কম্পিউটার তথ্য আদান-প্রদানের প্রযুক্তিকে বলা হয়— *(31st BCS)*
+11. কম্পিউটার থেকে কম্পিউটারে তথ্য আদান-প্রদানের প্রযুক্তিকে বলা হয়— *(30th BCS)*
+
+#### 22. Daily-Use Computing Technology (8)
+
+1. OCR কী থেকে কীসে রূপান্তরের জন্য ব্যবহার করা হয়? *(50th BCS)*
+2. QR কোডে কী ব্যবহৃত হয়? *(47th BCS)*
+3. চিকিৎসা ক্ষেত্রে কম্পিউটার-এর কাজ কোনটি? *(45th BCS)*
+4. RFID বলতে বোঝায়— *(43rd BCS)*
+5. RFID বলতে বুঝায়— *(41st BCS)*
+6. TV remote এর Carrier Frequency-র range কত? *(40th BCS)*
+7. কোনটিতে সাধারণত ইনফ্রারেড ডিভাইস ব্যবহার করা হয়? *(36th BCS)*
+8. আধুনিক মুদ্রণে ধাতুনির্মিত অক্ষরের প্রয়োজন ফুরাবার বড় কারণ— *(16th BCS)*
+
+#### 23. E-mail (5)
+
+1. ই-মেইল স্থানান্তর করতে কোন TCP/IP প্রটোকল ব্যবহার হয়? *(44th BCS)*
+2. কোন চিহ্নটি ই-মেইল ঠিকানায় অবশ্যই থাকবে? *(43rd BCS)*
+3. ই-মেইল গ্রহণ করার অধিক ব্যবহৃত প্রোটোকল কোনটি? *(38th BCS)*
+4. কোন চিহ্নটি ই-মেইল ঠিকানায় অবশ্যই থাকবে? *(38th BCS)*
+5. SMTP-এর পূর্ণরূপ কী? *(37th BCS)*
+
+#### 24. Client-Server Management (2)
+
+1. Apache এক ধরনের— *(41st BCS)*
+2. মাইক্রোসফট IIS হচ্ছে একটি— *(41st BCS)*
+
+#### 25. Mobile Technology Features (2)
+
+1. মোবাইল ফোনে কোন Mode-এ যোগাযোগ হয়? *(40th BCS)*
+2. 3G এর তুলনায় 4G-এর অতিরিক্ত বৈশিষ্ট্য কী? *(35th BCS)*
+
+#### 26. Tech Giants &amp; Their Services (5)
+
+1. অ্যামাজন-এর ক্লাউড প্লাটফর্ম কোনটি? *(44th BCS)*
+2. কোনটি মাইক্রোসফটের প্রথম প্রোগ্রাম? *(38th BCS)*
+3. iOS কোন প্রতিষ্ঠান বাজারজাত করে? *(37th BCS)*
+4. Oracle Corporation-এর প্রতিষ্ঠাতা কে? *(35th BCS)*
+5. সফটওয়্যার জগতে নামকরা প্রতিষ্ঠান কোনটি? *(19th BCS)*
+
+#### 27. Cloud Computing (7)
+
+1. ক্লাউড কম্পিউটিং কোন পরিষেবা প্রদান করে? *(50th BCS)*
+2. ইউটিলিটি-ভিত্তিক পরিষেবা প্রদানে কোন প্রযুক্তি Distributed Computing এর দৃষ্টান্ত? *(46th BCS)*
+3. নিচের কোনটি ক্লাউড কম্পিউটিং এর বৈশিষ্ট্য নয়? *(45th BCS)*
+4. কোন মডেলটি Cloud সেবা প্রদানকারীগণ ব্যবহার করে না? *(44th BCS)*
+5. কোন প্রযুক্তি 'Pay as You Go' মডেল অনুসরণ করে? *(43rd BCS)*
+6. ক্লাউড কম্পিউটিং-এর সার্ভিস মডেল কোনটি? *(41st BCS)*
+7. ক্লাউড সার্ভার কোনটিতে সবচেয়ে ভালো বর্ণনা করা সম্ভব? *(37th BCS)*
+
+#### 28. Social Networking (5)
+
+1. নিচের কোনটি সোস্যাল মিডিয়া প্ল্যাটফর্ম নয়? *(46th BCS)*
+2. Social Networking Site-এ যোগাযোগে কোন media ব্যবহৃত হয়? *(40th BCS)*
+3. নিচের কোনটি সামঞ্জস্যপূর্ণ নয়? (উইকিপিডিয়া) *(38th BCS)*
+4. LinkedIn-এর ক্ষেত্রে কোনটি সঠিক? *(36th BCS)*
+5. টুইটার কত সালে তৈরি হয়? *(35th BCS)*
+
+#### 29. Robotics (0)
+
+No questions found.
+
+#### 30. Cyber Crime &amp; Cyber Security (5)
+
+1. কোন সাইবার হুমকি নিরাপত্তা আলোচনায় ক্রমবর্ধমানভাবে তাৎপর্যপূর্ণ? *(50th BCS)*
+2. প্রতারণামূলকভাবে পাসওয়ার্ড ইত্যাদি অর্জনের অনুশীলনকে কী বলে? *(45th BCS)*
+3. কোন সাইবার আক্রমণে কম্পিউটার ব্যবহারযোগ্য করতে অর্থ দাবি করা হয়? *(44th BCS)*
+4. যে আক্রমণে বৈধ অনুরোধ সম্পূর্ণ করতে ব্যর্থ হয় সেটি কী? *(43rd BCS)*
+5. Cozy Bear একটি কি? *(39th BCS)*
+
++++
+</md></sn>
