@@ -1,10 +1,90 @@
 
-  <sn></sn>
+  <sn><md>### Math Category
+
++++ En
+
+* Real Numbers
+* LCM and HCF
+* Percentage
+* Simple and Compound Interest
+* Ratio and Proportion
+* Profit and Loss
+* Algebraic Formulas
+* Polynomial Factorization
+* Linear and Quadratic Equations
+* Linear and Quadratic Inequalities
+* Linear Simultaneous Equations
+* Exponents and Logarithms
+* Arithmetic and Geometric Sequences and Series
+* Theorems related to Lines, Angles, Triangles, and Quadrilaterals
+* Pythagoras' Theorem
+* Trigonometry
+* Circle-related Theorems
+* Mensuration - Planar and Solid objects
+* Set
+* Permutations and Combinations
+* Statistics
+* Probability
+
++++
+
+- বাস্তব সংখ্যা
+- ল.সা.গু. ও গ.সা.গু.
+- শতকরা
+- সরল ও যৌগিক মুনাফা
+- অনুপাত ও সমানুপাত
+- লাভ ও ক্ষতি
+- বীজগণিতিক সূত্রাবলী
+- বহুপদী উৎপাদক
+- সরল ও দ্বিপদী সমীকরণ
+- সরল ও দ্বিপদী অসমতা
+- সরল সহসমীকরণ
+- সূচক ও লগারিদম
+- সমান্তর ও গুণোত্তর অনুক্রম ও ধারা
+- রেখা, কোণ, ত্রিভুজ ও চতুর্ভুজ সংক্রান্ত উপপাদ্য
+- পিথাগোরাসের উপপাদ্য
+- ত্রিকোণমিতি
+- বৃত্ত সংক্রান্ত উপপাদ্য
+- পরিমিতি - সরলক্ষেত্র ও ঘনবস্তু
+- সেট
+- বিন্যাস ও সমাবেশ
+- পরিসংখ্যান
+- সম্ভাব্যতা
+</md></sn>
   <config>
     <tags>#05.categories</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 22 2026 08:56:48 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 22 2026 08:57:39 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-ygCfmuqgXu</id>
     <duration></duration>
   </config>
+<sn><md>### Analysis
+
+May not be accurate but a close overview which type of question appear most.
+
+| ক্যাটাগরি | প্রশ্ন সংখ্যা | শতকরা (%) |
+|---|---|---|
+| পরিমিতি – সরলক্ষেত্র ও ঘনবস্তু | ৫২ | ৯.৪% |
+| রেখা, কোণ, ত্রিভুজ ও চতুর্ভুজ সংক্রান্ত উপপাদ্য | ৪৫ | ৮.২% |
+| সূচক ও লগারিদম | ৪০ | ৭.২% |
+| অনুপাত ও সমানুপাত | ৩৮ | ৬.৯% |
+| শতকরা | ৩২ | ৫.৮% |
+| সেট | ৩২ | ৫.৮% |
+| সরল ও দ্বিপদী সমীকরণ | ৩০ | ৫.৪% |
+| লাভ ও ক্ষতি | ২৮ | ৫.১% |
+| বীজগণিতিক সূত্রাবলী | ২৫ | ৪.৫% |
+| সরল ও দ্বিপদী অসমতা | ২৫ | ৪.৫% |
+| সমান্তর ও গুণোত্তর অনুক্রম ও ধারা | ২৫ | ৪.৫% |
+| সরল ও যৌগিক মুনাফা | ২২ | ৪.০% |
+| বহুপদী উৎপাদক | ২০ | ৩.৬% |
+| বিন্যাস ও সমাবেশ | ২০ | ৩.৬% |
+| বাস্তব সংখ্যা | ১৯ | ৩.৪% |
+| ত্রিকোণমিতি | ১৮ | ৩.৩% |
+| সম্ভাব্যতা | ১৭ | ৩.১% |
+| ল.সা.গু. ও গ.সা.গু. | ১৫ | ২.৭% |
+| সরল সহসমীকরণ | ১৫ | ২.৭% |
+| বৃত্ত সংক্রান্ত উপপাদ্য | ১২ | ২.২% |
+| পরিসংখ্যান | ১২ | ২.২% |
+| পিথাগোরাসের উপপাদ্য | ১০ | ১.৮% |
+| **মোট** | **৫৫২** | **১০০%** |</md></sn>
