@@ -55,7 +55,7 @@
     <tags>#05.categories</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 22 2026 08:57:39 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 22 2026 09:01:54 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-ygCfmuqgXu</id>
     <duration></duration>
   </config>
@@ -87,4 +87,76 @@ May not be accurate but a close overview which type of question appear most.
 | বৃত্ত সংক্রান্ত উপপাদ্য | ১২ | ২.২% |
 | পরিসংখ্যান | ১২ | ২.২% |
 | পিথাগোরাসের উপপাদ্য | ১০ | ১.৮% |
-| **মোট** | **৫৫২** | **১০০%** |</md></sn>
+| **মোট** | **৫৫২** | **১০০%** |</md></sn><sn><md>### NCTB Book Chapter
+
+:::.row
+
+:::.col-12 .col-md-6
+**JSC** {.text-center}
+- Patterns
+- Profits
+- Measurement
+- Algebric formulae and Application
+- Algebric Fractions
+- Simple Simultaneous Equations
+- Set
+- Quadrilateral
+- Pythagoras Theorem
+- Circle
+- Information and Data
+:::
+
+:::.col-12 .col-md-6
+**SSC General Math** {.text-center}
+- Real Numbers
+- Sets and Functions
+- Algebric Expressions
+- Exponents and Logarithims
+- Equations in One variable
+- Lines,Angles and Triangles
+- Practical Geometry
+- Circle
+- Trigonometric Ratio
+- Distance and Elevation
+- Algebric Ratio and Proportion
+- Simple Simultaneous Equations in Two variable
+- Finite Series
+- Ratio,Similarity and Symmetry
+- Area Related Theorems and Construction
+- Mensuration
+- Statistics
+:::
+
+:::.col-12 .col-md-6
+**SSC Higher Math** {.text-center}
+- Set and Function
+- Algebric Expression
+- Geometry
+- Geometric Constructions
+- Equation
+- Inequality
+- Infinte Series
+- Trigonometry
+- Exponential and Logarithmic Function
+- Binomial Expansion
+- Coordinate Geometry
+- Planar Vector
+- Solid Geometry
+- Probability
+:::
+
+:::.col-12 .col-md-6
+**HSC** {.text-center}
+- Matrix
+- Vector
+- Straight Line
+- Circle
+- Binnash and Somabesh
+- Trigonometic Ratios
+- Songjukto koner Trigonometric Ratio
+- Function o Functioner Lekhchitro
+- Differentiation
+- Integration
+:::
+:::
+</md></sn>
