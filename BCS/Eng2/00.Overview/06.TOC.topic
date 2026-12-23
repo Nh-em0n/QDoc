@@ -1,15 +1,17 @@
 
-  <sn><md>### Chapters
+  <sn><md>### Chapters {.text-center}
+
+---
 
 :::.row .row-cols-1 .row-cols-lg-2
 
-##### Primary
+**Primary**
 - Part of Speech
 - Same Word as Different Parts of Speech
 - Subject Object
 - Phrase and Clause
 
-##### Secondary
+**Secondary**
 - Noun
 - Number and Gender
 - Pronoun
@@ -19,7 +21,7 @@
 - Connectors
 - Interjection
 
-##### Core
+**Core**
 - Verb
 - Tense
 - Subject-Verb Agreement
@@ -27,20 +29,20 @@
 - Narration
 - Tag question
 
-##### Sentence Transformation
+**Sentence Transformation**
 - Affirmative Negative Exclamatory
 - Degree
 - Voice Change
 - Simple Complex Compound
 
-##### Others
+**Others**
 - Articles
 - Conditionals
 - Modifer
 - Punctuation 
 - Correction
 
-##### Memorization
+**Memorization**
 - Idioms and Phrase
 - Proverbs
 - Synonyms
@@ -56,7 +58,7 @@
     <tags>#06.toc</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 23 2026 22:33:39 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 23 2026 22:36:20 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-hpsKV8gMhZ</id>
     <duration></duration>
   </config>
