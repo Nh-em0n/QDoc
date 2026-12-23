@@ -2,33 +2,40 @@
   <sn><md>### Categories
 
 * বাংলাদেশের ইতিহাস
-* বাংলাদেশে বিশিষ্ট
-* বাংলাদেশের অভ্যন্তরীণ
-* বাংলাদেশের কৃষি সম্পদ
-* বাংলাদেশের সংবিধান
-* বাংলাদেশের শিল্প ও বাণিজ্য
+* বাংলাদেশ পরিচিতি
 * বাংলাদেশের সরকার ব্যবস্থা
 * বাংলাদেশের রাজনৈতিক ব্যবস্থা
+* বাংলাদেশের সংবিধান
+* বাংলাদেশের শিল্প ও বাণিজ্য
+* বাংলাদেশের কৃষি সম্পদ
 * বাংলাদেশের অর্থনীতি
+* বাংলাদেশের অভ্যন্তরীণ বিষয়াবলি
+* বাংলাদেশে বিশিষ্ট
 * বাংলাদেশের জনসংখ্যা ও জাতি গোষ্ঠী
+* সাম্প্রতিক বাংলাদেশ
+
 
 +++ en
+Here is the English translation:
+
 * History of Bangladesh
-* Special in Bangladesh
-* Bangladesh Internals
-* Agricultural Resources of Bangladesh
+* Introduction to Bangladesh
+* Government system of Bangladesh
+* Political system of Bangladesh
 * Constitution of Bangladesh
-* Industry and Commerce of Bangladesh
-* Government System of Bangladesh
-* Political System of Bangladesh
+* Industry and commerce of Bangladesh
+* Agricultural resources of Bangladesh
 * Economy of Bangladesh
-* Population and Ethnic Groups of Bangladesh
+* Internal affairs of Bangladesh
+* Prominent in Bangladesh
+* Population and ethnic groups of Bangladesh
+* Recent Bangladesh
 +++</md></sn>
   <config>
     <tags>#05.category</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 23 2026 10:51:20 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 23 2026 11:28:08 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-gONU32BZct</id>
     <duration></duration>
   </config>
