@@ -1,10 +1,20 @@
 
-  <sn></sn>
+  <sn><md>### Properties
+
+| Key | Value |
+|:---------|:--------:|
+| Name   |  Inernational Affairs  |
+| Alias   |  IA  |
+| Group   | Gk   |
+| Marks   |  25:100 |
+| M%   |  12.5:11.11 % |
+| Updates  |  Dynamic  |
+| Method   | Memorization  |</md></sn>
   <config>
     <tags>#01.properties</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 23 2026 12:02:58 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 23 2026 12:05:26 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-j6LJUjxGK7</id>
     <duration></duration>
   </config>
