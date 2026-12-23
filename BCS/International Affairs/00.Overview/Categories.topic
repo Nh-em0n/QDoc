@@ -1,104 +1,41 @@
 
   <sn><md>### Categories
 
+- বিশ্বের সাম্প্রতিক ও চলমান ঘটনাপ্রবাহ
+- ভূগোল
+- ইতিহাস
+- যুদ্ধ, বিপ্লব, অপারেশন ও প্রতিরক্ষা
+- আন্তর্জাতিক রাষ্ট্র সরকার ও আইন
+- ভূ-রাজনীতি
+- জাতিসংঘ
+- আন্তর্জাতিক সংস্থা
+- অর্থনীতি ও উন্নয়ন
+- আন্তর্জাতিক পরিবেশগত ইস্যু
+- বিবিধ
+
++++ En
+- Recent Global Affairs
 - Geography
 - History
-- International State Government and Law
+- War, revolution, operation, and defense
+- International State, Government and Law
 - Geopolitics
-- United Nation
-- International Organization
-- Economics and Developement
-- International Enviromental Issue
+- United Nations
+- International Organizations
+- Economics and Development
+- International Environmental Issues
 - Miscellaneous
-
-+++ view chapter code
-We divide one chapter into several chapter,so we use code to place them in a same sequence
-
-| Chapter | Code |
-| --- | --- |
-| Geography | G |
-| History | H |
-| International State Government and Law | S |
-| Geopolitics | GP |
-| United Nation | U |
-| International Organization | IO |
-| Economics and Developement | EC |
-| International Enviromental Issue | EV |
-| Miscellaneous | M |
 +++
 </md></sn>
   <config>
     <tags>#categories</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Thu Sep 10 2026 09:59:37 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 23 2026 18:23:47 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-dfcH8VVJHY</id>
     <duration></duration>
   </config>
-<sn><md>### Toc Images
-
-
-- **Geography**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_geography1.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_geography2.png)
-	+++
-
-- **History**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_history1.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_history2.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_history3.png)
-	+++
-
-- **International State Government and Law**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_international_state_government_and_law1.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_international_state_government_and_law2.png)	
-	+++
-
-- **Geopolitics**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_geopolitics1.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_geopolitics2.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_geopolitics3.png)
-	+++
-
-- **United Nation**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_un1.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_un2.png)
-	+++
-
-- **International Organization**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_international_organization1.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_international_organization2.png)
-	+++
-
-- **Economics and Developement**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_economics_and_developement1.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_economics_and_developement2.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_economics_and_developement3.png)
-	+++
-
-- **International Enviromental Issue**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_international_issue1.png)
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_international_issue2.png)	
-	+++
-
-- **Miscellaneous**
-	+++ view
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_miscellaneous1.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_miscellaneous2.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_miscellaneous3.png)
-	![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/BCS/International%20Affairs/00.Category%20Analysis/assets/george_toc_miscellaneous4.png)
-	+++
-
-</md></sn><sn><md>### Geography
+<sn><md>### Geography
 
 ####  **মহাদেশ:**
 * **এশিয়া:** দূরপ্রাচ্য (জাপান), দক্ষিণ পূর্ব এশিয়া (ফিলিপাইন, ইন্দোনেশিয়া, মালয়েশিয়া, বোর্নিও দ্বীপ, নিউগিনি দ্বীপ, তিমুর দ্বীপ), দক্ষিণ এশিয়া (ভারত, সেভেন সিস্টার্স), মধ্য এশিয়া, দক্ষিণ-পশ্চিম এশিয়া (আরব উপদ্বীপ)
