@@ -1,10 +1,20 @@
 
-  <sn></sn>
+  <sn><md>### Phases
+
+&gt; **Phase:** Combinatation of multiple Tasks.
+
+**Codes Meaning:**
+
+- `p`: phase
+- `t`: task
+- `r`: revise 
+- `n`: note it 
+</md></sn>
   <config>
     <tags>#what is phase</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 23 2026 18:54:49 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 23 2026 18:56:21 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-OhLXNFbKMV</id>
     <duration></duration>
   </config>
