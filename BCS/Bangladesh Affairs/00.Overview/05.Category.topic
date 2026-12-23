@@ -1,21 +1,32 @@
 
   <sn><md>### Categories
 
-*   **বাংলাদেশের ইতিহাস** (History of Bangladesh)
-*   **বাংলাদেশে বিশিষ্ট** (Distinguished Personalities of Bangladesh)
-*   **বাংলাদেশের কৃষি সম্পদ** (Agricultural Resources of Bangladesh)
-*   **বাংলাদেশের সংবিধান** (Constitution of Bangladesh)
-*   **বাংলাদেশের শিল্প ও বাণিজ্য** (Industry and Commerce of Bangladesh)
-*   **বাংলাদেশের সরকার ব্যবস্থা** (Government System of Bangladesh)
-*   **বাংলাদেশের রাজনৈতিক ব্যবস্থা** (Political System of Bangladesh)
-*   **বাংলাদেশের অর্থনীতি** (Economy of Bangladesh)
-*   **বাংলাদেশের জনসংখ্যা ও জাতি গোষ্ঠী** (Population and Ethnic Groups of Bangladesh)
-</md></sn>
+* বাংলাদেশের ইতিহাস
+* বাংলাদেশে বিশিষ্ট
+* বাংলাদেশের কৃষি সম্পদ
+* বাংলাদেশের সংবিধান
+* বাংলাদেশের শিল্প ও বাণিজ্য
+* বাংলাদেশের সরকার ব্যবস্থা
+* বাংলাদেশের রাজনৈতিক ব্যবস্থা
+* বাংলাদেশের অর্থনীতি
+* বাংলাদেশের জনসংখ্যা ও জাতি গোষ্ঠী
+
++++ en
+* History of Bangladesh
+* Distinguished [People] in Bangladesh
+* Agricultural Resources of Bangladesh
+* Constitution of Bangladesh
+* Industry and Commerce of Bangladesh
+* Government System of Bangladesh
+* Political System of Bangladesh
+* Economy of Bangladesh
+* Population and Ethnic Groups of Bangladesh
++++</md></sn>
   <config>
     <tags>#05.category</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 22 2026 14:38:26 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 23 2026 08:54:24 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-gONU32BZct</id>
     <duration></duration>
   </config>
