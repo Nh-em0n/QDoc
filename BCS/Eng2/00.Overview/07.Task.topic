@@ -1,10 +1,21 @@
 
-  <sn></sn>
+  <sn><md>### Phases
+
+We will continuosly revising the memorization part parallely with each group.
+
+- **p1:** Memorization[n]
+- **p2:** Primary + Memorization[1]
+- **p3:** Secondary + Primary[r] + Memorization[2]
+- **p4:** Core + Memorization[3]
+- **p5:** Others + Memorization[4]
+- **p6:** Core + Memorization[5]
+- will be added later
+</md></sn>
   <config>
     <tags>#07.task</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 23 2026 22:36:36 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 23 2026 22:40:43 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-18qT7iJfBZ</id>
     <duration></duration>
   </config>
