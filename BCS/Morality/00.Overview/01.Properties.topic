@@ -1,10 +1,20 @@
 
-  <sn></sn>
+  <sn><md>### Properties
+
+| Key | Value |
+|:---------|:--------:|
+| Name   |  Ethics, Values and Good Governance  |
+| Alias   |  Morality  |
+| Group   |  Morality  |
+| Marks   |  15 : 0 |
+| M%   |  7.5 : 0 % |
+| Updates  |  Constant  |
+| Method   | Memorization  |</md></sn>
   <config>
     <tags>#01.properties</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Thu Dec 24 2026 17:40:32 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Thu Dec 24 2026 17:44:10 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-evLIa1yM2A</id>
     <duration></duration>
   </config>
