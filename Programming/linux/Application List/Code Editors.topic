@@ -1,10 +1,19 @@
 
-  <sn></sn>
+  <sn><md>### Code Editors
+
++++ Benchmark
+![img](https://raw.githubusercontent.com/Nh-em0n/QDoc/main/Programming/linux/Application%20List/assets/Screenshot%20From%202026-12-24%2009-54-16.png)
++++
+
+- [Winc](https://winc.si/downloads/) Fastes built in Rust
+- [RSCode](https://rscode.app/) also built in rust(vs code)
+- Sublime
+- VsCode</md></sn>
   <config>
     <tags>#code editors</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Thu Dec 24 2026 09:52:28 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Thu Dec 24 2026 09:59:04 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-S6n4bZnX60</id>
     <duration></duration>
   </config>
